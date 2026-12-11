@@ -1,0 +1,13 @@
+interface:
+  display_name: 微信公众号科研绘图 R 教程
+  short_description: 识别科研图截图、选择R包、模拟数据、编写可运行源码与公众号分步骤教学文章
+  default_prompt: 使用 $wechat-r-figure-tutorial，根据我上传的科研图截图生成 R 绘图教程、数据表和完整源码。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
